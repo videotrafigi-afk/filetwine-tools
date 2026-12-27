@@ -154,3 +154,59 @@ html:lang(ur) :is(li,p,h1,summary) {line-height:1.95}
 .walk .install,.walk p,.walk li {overflow-wrap:anywhere}
 .install {max-width:100%}
 @media(max-width:540px){.languages summary,.languages:first-child summary {font-size:14px;padding:6px 0}.languages div a {font-size:15px}}
+
+
+/* Android tutorials */
+.film-link,.compare,.support a {color:var(--brand);font-weight:650;display:inline-flex;gap:10px;align-items:center;margin-top:16px}
+.android .film-link {color:var(--mint);font-size:15px}
+.support {border-top:1px solid var(--line)}
+.support h2 {margin-top:12px}
+.support details a {display:inline}
+.watch {display:grid;grid-template-columns:minmax(260px,366px) minmax(0,1fr);column-gap:clamp(38px,6vw,84px);align-items:start;padding:48px 0 60px}
+.watch video {display:block;width:100%;height:auto;aspect-ratio:9/16;background:#1b1839;border-radius:24px;grid-area:1/1/3/2;box-shadow:0 14px 36px -16px #37296b60}
+.film-heading,.film-steps {grid-column:2}
+.film-heading {align-self:end}
+.watch h1 {font-size:clamp(38px,4.2vw,58px);letter-spacing:-.045em;margin:14px 0 18px}
+.watch .lead {max-width:600px}
+.film-steps ol {margin-top:24px}
+.film-steps .install {margin-top:8px}
+.tip {color:var(--sub);max-width:610px;border-inline-start:3px solid #77d6b8;padding-inline-start:16px;margin-top:25px;font-size:15px}
+.practice {padding:clamp(25px,5vw,60px);background:#e6f8f3;border-radius:25px;display:grid;grid-template-columns:1fr 240px;gap:10%;align-items:center}
+.practice .eyebrow {color:#135f55}
+.practice h2 {margin:14px 0 18px}
+.practice .map {transform:rotate(2deg);display:block}
+.practice img {width:100%;display:block;border-radius:8px;box-shadow:0 9px 25px #19383125}
+.practice .compare {display:flex;width:fit-content}
+.films {padding:40px 0;border-top:1px solid var(--line)}
+.films h2 {font-size:29px;margin-bottom:22px}
+.films>div {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,264px),1fr));gap:20px}
+.film-item {display:flex;align-items:center;gap:17px;border-radius:16px;border:1px solid var(--line);padding:12px;background:white;transition:border-color .2s}
+.film-item:hover {border-color:var(--brand);text-decoration:none}
+.film-item img {display:block;flex:none;width:78px;height:auto;border-radius:8px}
+.film-item strong {display:block;font-size:19px;line-height:1.24;letter-spacing:-.025em}
+.film-item small {display:block;margin-top:12px;font-weight:600;color:var(--brand);font-size:14px}
+@media(pointer:coarse) {
+ .scan {display:none}
+ .android {grid-template-columns:1fr}
+}
+@media(max-width:850px) {
+ .watch {display:flex;flex-direction:column;padding:26px 0 36px}
+ .watch video {align-self:center;max-width:min(320px,35vh);border-radius:17px}
+ .film-heading {width:100%;margin-bottom:20px}
+ .film-heading h1 {font-size:clamp(30px,7vw,43px);margin:8px 0 14px}
+ .film-heading .lead {font-size:16px}
+ .practice {grid-template-columns:1fr;gap:28px}
+ .practice .map {max-width:210px;margin:0 auto}
+ .films {padding:32px 0}
+}
+@media(max-width:540px) {
+ nav {gap:15px}
+ .support-link {font-size:12px}
+ .watch video {max-width:min(290px,34vh)}
+}
+@media(max-width:390px) {
+ header:has(.support-link) nav {gap:10px}
+ header:has(.support-link) .brand {font-size:16px;gap:5px}
+ header:has(.support-link) .android-link {font-size:12px;gap:3px}
+ header:has(.support-link) .android-link span {display:none}
+}
