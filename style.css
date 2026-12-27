@@ -134,3 +134,23 @@ footer {flex-wrap:wrap;gap:16px}
   .terms {font-size:13px}
   .links a {padding:14px 16px}
 }
+
+.languages {border:0;margin:6px auto 0}
+.languages summary,.languages:first-child summary {padding:10px 0;color:var(--brand);font-size:15px;gap:12px;justify-content:flex-start;width:fit-content}
+.languages summary::after {content:"⌄"}
+.languages[open] summary::after {content:"⌃"}
+.languages div,.links .languages div {display:flex;gap:7px;flex-wrap:wrap;padding:7px 0 17px}
+.languages div a,.links .languages div a {padding:7px 13px;background:#efecff;color:#4626b9;font-weight:600;border-radius:10px}
+.languages a:hover {background:#e2ddff}
+.links .languages {margin-top:20px}
+[dir=rtl] li {padding-left:0;padding-right:46px}
+[dir=rtl] li:before {right:0;left:auto}
+[dir=rtl] details p {padding-inline:0 24px}
+[dir=rtl] .brand {direction:ltr}
+[dir=rtl] strong {unicode-bidi:isolate}
+html:is([dir=rtl],:lang(hi),:lang(bn),:lang(th)) :is(h1,h2,.eyebrow,.lead,summary,.install,.terms,li) {letter-spacing:normal;line-height:1.55}
+html:lang(ur) :is(li,p,h1,summary) {line-height:1.95}
+:lang(zh) h1,:lang(ja) h1,:lang(ko) h1 {letter-spacing:-.01em;line-height:1.26}
+.walk .install,.walk p,.walk li {overflow-wrap:anywhere}
+.install {max-width:100%}
+@media(max-width:540px){.languages summary,.languages:first-child summary {font-size:14px;padding:6px 0}.languages div a {font-size:15px}}
