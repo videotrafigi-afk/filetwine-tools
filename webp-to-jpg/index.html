@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8fe">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' blob: data:; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>WebP to JPG Converter – No Uploads | FileTwine</title>
+  <meta name="description" content="Convert a still WebP to JPG in your browser for a form or document. Choose PNG to keep transparent areas. No account or daily limit.">
+  <link rel="canonical" href="https://videotrafigi-afk.github.io/filetwine-tools/webp-to-jpg/">
+
+  <meta property="og:title" content="WebP to JPG Converter – No Uploads | FileTwine">
+  <meta property="og:description" content="Convert a still WebP to JPG in your browser for a form or document. Choose PNG to keep transparent areas. No account or daily limit.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://videotrafigi-afk.github.io/filetwine-tools/webp-to-jpg/">
+  <meta property="og:site_name" content="FileTwine">
+  <meta property="og:image" content="https://videotrafigi-afk.github.io/filetwine-tools/feature.png">
+  <meta property="og:image:alt" content="FileTwine · Offline file converter">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../convert.js" defer></script><script src="../demo.js" defer></script>
+</head>
+<body data-sample="webp">
+  <header class="wrap">
+    <a class="brand" href="../"><img src="../mark.svg" alt="" width="38" height="38">FileTwine</a>
+    <nav><a href="#guides">Tools &amp; guides</a><a class="android-link" href="https://play.google.com/store/apps/details?id=com.fyrontoapps.convert&amp;referrer=utm_source%3Dfiletwine_web%26utm_medium%3Dorganic%26utm_campaign%3Dwebp_jpg">Google Play <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <div class="hero wrap">
+      <div class="intro">
+        <p class="eyebrow">Free image converter</p>
+        <h1>Convert WebP <em>to JPG.</em></h1>
+        <p class="lead">A form won’t take your WebP? Save it as a JPG with a white background, or choose PNG to keep it transparent.</p>
+        <div class="trust"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2 3.8 5.5v6c0 5 3.6 8.2 8.2 10.5 4.6-2.3 8.2-5.5 8.2-10.5v-6Z"/><path d="m8.4 11.8 2.4 2.4 4.9-5"/></svg>No uploads <span>·</span> No account</div>
+      </div>
+      <section id="tool" class="tool" aria-label="Convert one photo">
+        <input id="photo" type="file" hidden accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+        <div class="drop" id="drop">
+          <div id="empty">
+            <svg class="art" viewBox="0 0 180 105" role="img" aria-label="A landscape photo and a JPG file">
+              <g transform="translate(20 21) rotate(-12 44 34)">
+                <rect width="88" height="70" rx="10" fill="#fff" stroke="#cbc1f5" stroke-width="2"/>
+                <rect x="6" y="6" width="76" height="54" rx="6" fill="#c9c4ff"/>
+                <circle cx="27" cy="22" r="9" fill="#fff6be"/>
+                <path d="M6 45 24 31Q27 29 30 32L60 60H12Q6 60 6 54Z" fill="#209977"/>
+                <path d="M27 60 57 26Q60 23 63 26L82 44V54Q82 60 76 60Z" fill="#59dbb0"/>
+              </g>
+              <g transform="translate(92 12) rotate(10 30 38)">
+                <path d="M0 10Q0 0 10 0H45L65 20V70Q65 80 55 80H10Q0 80 0 70Z" fill="#5937d4"/>
+                <path d="M45 0V13Q45 20 52 20H65Z" fill="#b0a1ff"/>
+                <path d="M13 27H35M13 35H48" stroke="#ab99fc" stroke-width="4" stroke-linecap="round"/>
+                <text x="12" y="64" font-size="19" fill="white" font-weight="800">JPG</text>
+              </g>
+              <path d="m51 4 2.4 7.5 7.6 2.3-7.6 2.4L51 24l-2.4-7.8L41 14l7.6-2.5Z" fill="#8c71f4"/>
+              <g fill="#32bd98"><circle cx="170" cy="61" r="3"/><circle cx="9" cy="48" r="3"/></g>
+            </svg>
+            <button class="primary" type="button" id="choose"><span aria-hidden="true">＋</span> Choose a photo</button>
+            <p class="hint">or drop one JPG, PNG or WebP here</p>
+          </div>
+          <div id="selected" hidden>
+            <span class="file-icon" aria-hidden="true" id="file-type">IMG</span>
+            <b id="filename"></b><span id="size"></span>
+            <button class="text" id="clear" type="button">Remove photo</button>
+          </div>
+        </div>
+        <fieldset>
+          <legend>Save as</legend>
+          <div class="formats">
+            <label><input type="radio" name="output" value="pdf"><span>PDF</span></label>
+            <label><input type="radio" name="output" value="jpg" checked><span>JPG</span></label>
+            <label><input type="radio" name="output" value="png"><span>PNG</span></label>
+          </div>
+        </fieldset>
+        <p id="status" role="status" aria-live="polite"></p>
+        <button type="button" class="primary" id="save" hidden>Download JPG</button>
+        <button type="button" class="text" id="sample">Try a sample photo</button>
+        <div id="result" hidden>
+          <a id="again" class="primary" download>Download again</a>
+          <p>Need to save one PDF page as a JPG? <a href="https://play.google.com/store/apps/details?id=com.fyrontoapps.convert&amp;referrer=utm_source%3Dfiletwine_web%26utm_medium%3Dorganic%26utm_campaign%3Dwebp_jpg_result">Get FileTwine for Android ↗</a></p>
+        </div>
+        <noscript>Enable JavaScript to convert a photo on this device.</noscript>
+      </section>
+    </div>
+    <section class="android wrap" id="android">
+      <div>
+        <p class="eyebrow">FileTwine for Android 10+</p>
+        <h2>Need just one page of a PDF?</h2>
+        <p>Open a PDF on your phone. FileTwine shows what you can do with it. Save one page as a JPG or export every page as a PNG in a ZIP file.</p>
+        <a class="install" href="https://play.google.com/store/apps/details?id=com.fyrontoapps.convert&amp;referrer=utm_source%3Dfiletwine_web%26utm_medium%3Dorganic%26utm_campaign%3Dwebp_jpg">Get it on Google Play ↗</a>
+        <p class="terms">Five free exports a day · No ads</p>
+      </div>
+      <div class="scan"><img src="../play-qr.png" alt="QR code for FileTwine on Google Play" width="189" height="189"><p>Scan to open Google Play</p></div>
+    </section>
+    <section class="guide wrap">
+      <h2>Quick guide</h2><div><details open><summary>How do I convert WebP to JPG?</summary><p>Choose a still WebP image. Leave <strong>JPG</strong> selected and click <strong>Download JPG</strong>. A new file ending in <strong>-converted.jpg</strong> appears in your browser downloads. A site that accepts JPEG images can usually use this file.</p></details>
+<details><summary>Why is the background white?</summary><p>JPG cannot store transparency. For a logo with a see-through background, select <strong>PNG</strong> instead. Renaming the original file won’t change its format.</p></details>
+<details><summary>Why does a WebP animation fail?</summary><p>The tool accepts still images only. It rejects animated pictures to avoid silently dropping frames. Try a still version of the picture.</p></details>
+<details><summary>Which pictures can I use?</summary><p>Choose one still JPG, PNG or WebP at a time. The limits are 16 MiB, 16 megapixels and 8,192 pixels per side. If the photo is too large, resize it first.</p></details>
+<details><summary>Does FileTwine upload my photo?</summary><p>No. Your browser converts the image on this device. No account is needed. A cloud picker may need a connection to retrieve a file you choose. The website has no analytics scripts.</p></details>
+<details><summary>How many files can I convert?</summary><p>There is no daily limit for this browser tool. On Android, five successful single-file exports are free every day. An optional one-time Pro purchase removes the daily limit and adds batches of up to 100 files.</p></details>
+</div>
+    </section>
+    <section class="links wrap" id="guides">
+      <h2>More tools &amp; guides</h2>
+      <div><a href="../" lang="en">JPG to PDF <span aria-hidden="true">↗</span></a><a href="../pdf-to-jpg-android/" lang="en">PDF to JPG on Android <span aria-hidden="true">↗</span></a><a href="../combine-photos-into-one-pdf-android/" lang="en">Combine photos into a PDF <span aria-hidden="true">↗</span></a><a href="../tr/" lang="tr">Türkçe rehber <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Fyronto Apps</span><a href="mailto:support@fyronto.com">support@fyronto.com</a><a href="https://videotrafigi-afk.github.io/filetwine-privacy/">Android privacy policy</a></footer>
+</body>
+</html>
